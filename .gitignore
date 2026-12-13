@@ -1,0 +1,16 @@
+node_modules/
+.pnp.*
+dist/
+coverage/
+.nyc_output/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.heapsnapshot
+*.cpuprofile
+*.trace
+*.dump
+*.sql.gz
+results/*.csv
+results/*.json
